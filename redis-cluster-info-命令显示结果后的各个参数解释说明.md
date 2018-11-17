@@ -1,7 +1,6 @@
 **cluster info 命令后的结果显示如下：**
 
-[source,shell]
-----
+``` shell
 cluster_state:ok
 cluster_slots_assigned:16384
 cluster_slots_ok:16384
@@ -13,4 +12,4 @@ cluster_current_epoch:6
 cluster_my_epoch:2
 cluster_stats_messages_sent:1483972
 cluster_stats_messages_received:1483968
-----
+```
