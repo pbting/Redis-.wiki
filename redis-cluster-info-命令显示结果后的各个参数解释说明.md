@@ -1,3 +1,6 @@
+
+CLUSTER INFO provides INFO style information about Redis Cluster vital parameters. The following is a sample output, followed by the description of each field reported.
+
 **cluster info 命令后的结果显示如下：**
 
 ``` shell
@@ -25,3 +28,4 @@ cluster_stats_messages_received:1483968
 1. cluster_stats_messages_sent: Number of messages sent via the cluster node-to-node binary bus.
 1. cluster_stats_messages_received: Number of messages received via the cluster node-to-node binary bus.
 More information about the Current Epoch and Config Epoch variables are available in the Redis Cluster specification document.
+
