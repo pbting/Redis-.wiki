@@ -7,4 +7,4 @@
 1. cluster-migration-barrier <count>:主节点需要的最小从节点数，只有达到这个数，主节点失败时，它从节点才会进行迁移。更详细介绍可以看本教程后面关于副本迁移到部分。
 1. cluster-require-full-coverage <yes/no>:在部分key所在的节点不可用时，如果此参数设置为”yes”(默认值), 则整个集群停止接受操作；如果此参数设置为”no”，则集群依然为可达节点上的key提供读操作。
 
-**参考：**http://ifeve.com/redis-cluster-tutorial/
+**参考**: http://ifeve.com/redis-cluster-tutorial/
